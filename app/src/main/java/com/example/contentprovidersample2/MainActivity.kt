@@ -35,7 +35,7 @@ class MainActivity : ComponentActivity() {
 
     private fun readusersFromContentProviderSample1() {
         val usersUri = Uri.parse(
-            "content://com.example.contentprovicersample1.provider/users"
+            "content://com.example.contentprovicersample1.provider/users/1"
         )
 
         val cursor = contentResolver.query(
